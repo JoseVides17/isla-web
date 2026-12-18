@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Descubre playas, cayos y experiencias inolvidables en San Andrés. Encuentra tu próximo plan en la isla."
+    />
+    <meta name="theme-color" content="#f8f7f2" />
+    <title>Isla Viva — Descubre San Andrés</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Isla Viva, inicio">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>isla<span class="brand-accent">viva</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link active" href="#destinos">Explorar</a>
+        <a class="nav-link" href="#sobre-la-isla">La isla</a>
+        <a class="nav-link" href="#consejos">Consejos</a>
+      </nav>
+      <a class="header-cta" href="#destinos">
+        Planea tu viaje <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Mar turquesa y playa tropical"></div>
+        <div class="hero-content">
+          <div class="eyebrow hero-eyebrow"><span></span> TU PRÓXIMA AVENTURA EMPIEZA AQUÍ</div>
+          <h1 id="hero-title">El paraíso<br />sí tiene <em>dirección.</em></h1>
+          <p>
+            Siete tonos de mar, días sin afán y una isla que se queda contigo.
+            Bienvenido a San Andrés.
+          </p>
+          <a class="hero-button" href="#destinos">
+            Encuentra tu lugar <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="hero-note">
+          <span class="note-icon" aria-hidden="true">⌖</span>
+          <span><strong>San Andrés</strong><br />Caribe colombiano</span>
+        </div>
+        <div class="hero-pagination" aria-hidden="true"><span></span><i></i><i></i></div>
+      </section>
+
+      <section class="intro section-wrap" id="sobre-la-isla">
+        <div>
+          <div class="eyebrow"><span></span> UNA ISLA, MIL PLANES</div>
+          <h2>¿Qué se te antoja<br />descubrir <em>hoy?</em></h2>
+        </div>
+        <p class="intro-copy">
+          Desde cayos de agua cristalina hasta rincones llenos de historia.
+          Encuentra el plan perfecto para vivir la isla a tu manera.
+        </p>
+      </section>
+
+      <section class="catalog section-wrap" id="destinos" aria-label="Catálogo de destinos">
+        <div class="catalog-toolbar">
+          <div class="filters" role="group" aria-label="Filtrar destinos">
+            <button class="filter-chip selected" type="button" data-filter="all" aria-pressed="true">Todo</button>
+            <button class="filter-chip" type="button" data-filter="playa" aria-pressed="false">Playas y cayos</button>
+            <button class="filter-chip" type="button" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>
+            <button class="filter-chip" type="button" data-filter="experiencia" aria-pressed="false">Experiencias</button>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Buscar destinos</span>
+            <input id="destination-search" type="search" placeholder="Busca un lugar..." autocomplete="off" />
+            <kbd>⌘ K</kbd>
+          </label>
+        </div>
+
+        <div class="results-line">
+          <p><strong id="result-count">8 lugares</strong> para enamorarte de la isla</p>
+          <span class="sort-label">SAN ANDRÉS, COLOMBIA <span aria-hidden="true">⌖</span></span>
+        </div>
+
+        <div class="destination-grid" id="destination-grid">
+          <article class="destination-card" data-category="playa" data-name="Johnny Cay cayo playa palmeras">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce Johnny Cay">
+              <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Agua cristalina de color turquesa" />
+              <span class="image-tag">EL FAVORITO</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>Johnny Cay</h3><span class="card-number">01</span></div>
+              <p>Un cayo de palmeras, arena blanca y mar de siete colores.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> Medio día</span><button class="save-button" type="button" aria-label="Guardar Johnny Cay" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="playa" data-name="Acuario Haynes Cay snorkel mar">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce el Acuario y Haynes Cay">
+              <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85" alt="Personas disfrutando de una actividad en el mar" loading="lazy" />
+              <span class="image-tag">AGUA DE CRISTAL</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>Acuario &amp; Haynes Cay</h3><span class="card-number">02</span></div>
+              <p>Camina sobre el mar y explora un acuario natural increíble.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> 3–4 horas</span><button class="save-button" type="button" aria-label="Guardar Acuario y Haynes Cay" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="naturaleza" data-name="La Piscinita naturaleza snorkel peces">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce La Piscinita">
+              <img src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=900&q=85" alt="Buceo entre peces en aguas tropicales" loading="lazy" />
+              <span class="image-tag">BAJO EL AGUA</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>La Piscinita</h3><span class="card-number">03</span></div>
+              <p>Un rincón natural perfecto para nadar entre peces de colores.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> 2–3 horas</span><button class="save-button" type="button" aria-label="Guardar La Piscinita" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="playa" data-name="Rocky Cay playa caminar mar">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce Rocky Cay">
+              <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Playa tropical con palmeras y mar azul" loading="lazy" />
+              <span class="image-tag">PLAN RELAJADO</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>Rocky Cay</h3><span class="card-number">04</span></div>
+              <p>Una caminata tranquila por aguas bajas hasta un pequeño cayo.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> 2–4 horas</span><button class="save-button" type="button" aria-label="Guardar Rocky Cay" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="experiencia" data-name="West View clavado tobogán experiencia">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce West View">
+              <img src="https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=900&q=85" alt="Vista panorámica de la costa caribeña" loading="lazy" />
+              <span class="image-tag">UN CLAVADO Y LISTO</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>West View</h3><span class="card-number">05</span></div>
+              <p>Escaleras al mar, trampolín y una dosis de aventura caribeña.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> 1–2 horas</span><button class="save-button" type="button" aria-label="Guardar West View" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="experiencia" data-name="Cueva de Morgan historia cultura experiencia">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce la Cueva de Morgan">
+              <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85" alt="Olas rompiendo sobre una costa rocosa" loading="lazy" />
+              <span class="image-tag">HISTORIAS DE PIRATAS</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>Cueva de Morgan</h3><span class="card-number">06</span></div>
+              <p>Una parada para conocer las leyendas y el pasado de la isla.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> 1–2 horas</span><button class="save-button" type="button" aria-label="Guardar Cueva de Morgan" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="naturaleza" data-name="Hoyo Soplador naturaleza geología">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce el Hoyo Soplador">
+              <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=900&q=85" alt="Costa rocosa y mar caribeño" loading="lazy" />
+              <span class="image-tag">FUERZA NATURAL</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>Hoyo Soplador</h3><span class="card-number">07</span></div>
+              <p>El mar se abre paso entre las rocas en este curioso fenómeno.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> 30–60 min</span><button class="save-button" type="button" aria-label="Guardar Hoyo Soplador" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+          <article class="destination-card" data-category="playa" data-name="Spratt Bight playa centro atardecer">
+            <a class="card-image-link" href="#consejos" aria-label="Conoce Spratt Bight">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Arena clara y mar azul junto a la playa" loading="lazy" />
+              <span class="image-tag">EN EL CORAZÓN DE LA ISLA</span>
+            </a>
+            <div class="card-content">
+              <div class="card-heading"><h3>Spratt Bight</h3><span class="card-number">08</span></div>
+              <p>La playa urbana para caminar, ver el atardecer y no mirar el reloj.</p>
+              <div class="card-footer"><span><span aria-hidden="true">◷</span> A tu ritmo</span><button class="save-button" type="button" aria-label="Guardar Spratt Bight" aria-pressed="false">♡</button></div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No encontramos lugares con esa búsqueda. Prueba con otro nombre o categoría.</p>
+      </section>
+
+      <section class="island-note" id="consejos">
+        <div class="island-note-inner">
+          <div class="note-illustration" aria-hidden="true">☼</div>
+          <div>
+            <div class="eyebrow"><span></span> UN CONSEJO DE ISLEÑO</div>
+            <h2>La isla se disfruta<br />mejor <em>sin afán.</em></h2>
+            <p>Revisa el clima antes de salir a los cayos, lleva protector solar y deja cada rincón tan bonito como lo encontraste.</p>
+          </div>
+          <a class="text-link" href="#destinos">Seguir explorando <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Isla Viva, inicio">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>isla<span class="brand-accent">viva</span></span>
+      </a>
+      <p>Un pedacito del Caribe para llevar contigo.</p>
+      <span class="footer-location">SAN ANDRÉS · COLOMBIA</span>
+      <small>Las fotografías son ilustrativas y pueden no corresponder al destino.</small>
+    </footer>
+  </body>
+</html>
